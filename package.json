@@ -1,0 +1,39 @@
+{
+  "name": "@discordjs/pro-db",
+  "version": "1.0.0",
+  "description": "حزمة قوية وسهلة لإدارة قواعد البيانات JSON مع ميزات متقدمة",
+  "main": "index.js",
+  "scripts": {
+    "test": "node test.js"
+  },
+  "keywords": [
+    "database",
+    "json",
+    "db",
+    "storage",
+    "file",
+    "simple",
+    "pro-db",
+    "json-database",
+    "local-database",
+    "arabic"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/pro-db.git"
+  },
+  "bugs": {
+    "url": "https://github.com/yourusername/pro-db/issues"
+  },
+  "homepage": "https://github.com/yourusername/pro-db#readme",
+  "engines": {
+    "node": ">=12.0.0"
+  },
+  "files": [
+    "index.js",
+    "README.md",
+    "LICENSE"
+  ]
+}
