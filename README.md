@@ -7,7 +7,7 @@ A powerful and easy-to-use JSON database package for Node.js
 ## التثبيت / Installation
 
 ```bash
-npm install pro-db
+npm install @discordjs/pro-db
 ```
 
 ## الاستخدام الأساسي / Basic Usage
@@ -271,5 +271,6 @@ MIT
 ## المساهمة / Contributing
 
 نرحب بالمساهمات! يرجى فتح issue أو pull request.
+
 
 Contributions are welcome! Please open an issue or submit a pull request.
